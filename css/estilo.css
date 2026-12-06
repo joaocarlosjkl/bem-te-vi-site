@@ -205,3 +205,6 @@ details p { margin: .6rem 0 0; color: var(--texto-suave); }
   .visor-seta { top: auto; bottom: 1rem; transform: none; }
 }
 .etapa h3 { margin: 1.75rem 0 .4rem; font-size: 1.15rem; }
+.pagina-simples { padding: 2rem 0 3.5rem; }
+body { min-height: 100vh; display: flex; flex-direction: column; }
+body > main { flex: 1; }
