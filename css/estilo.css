@@ -208,3 +208,25 @@ details p { margin: .6rem 0 0; color: var(--texto-suave); }
 .pagina-simples { padding: 2rem 0 3.5rem; }
 body { min-height: 100vh; display: flex; flex-direction: column; }
 body > main { flex: 1; }
+
+/* Menu no celular: só o logo e um botão */
+.menu-celular { display: none; margin: 0 0 0 auto; position: relative; background: none; border: 0; padding: 0; }
+.menu-celular summary {
+  list-style: none; cursor: pointer; padding: .4rem .8rem; border: 1px solid var(--borda); border-radius: .5rem;
+  color: var(--titulo); font-size: .95rem; user-select: none;
+}
+.menu-celular summary::-webkit-details-marker { display: none; }
+.menu-celular[open] summary { background: var(--superficie); }
+.menu-celular nav {
+  position: absolute; right: 0; top: calc(100% + .4rem); min-width: 12rem; display: flex; flex-direction: column;
+  background: var(--superficie); border: 1px solid var(--borda); border-radius: .6rem; padding: .4rem; box-shadow: 0 10px 30px rgba(0,0,0,.5);
+}
+.menu-celular nav a { padding: .6rem .8rem; text-decoration: none; color: var(--texto); border-radius: .4rem; }
+.menu-celular nav a:hover { background: var(--fundo); color: var(--titulo); }
+@media (max-width: 640px) {
+  .topo .menu { display: none; }
+  .menu-celular { display: block; }
+  .marca-nome { display: none; }
+}
+.sem-quebra { white-space: nowrap; }
+h1, h2, h3, .marca { -webkit-hyphens: manual; hyphens: manual; }

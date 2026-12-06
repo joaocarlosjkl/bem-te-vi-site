@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Créditos do Bem-te-vi</title>
   <meta name="description" content="Dados e ferramentas abertas que o Bem-te-vi usa, com as fontes e licenças.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Créditos do Bem-te-vi">
+  <meta property="og:description" content="Dados e ferramentas abertas que o Bem-te-vi usa, com as fontes e licenças.">
+  <meta property="og:image" content="https://bemtevi.fot.br/img/og-imagem.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://bemtevi.fot.br/creditos.html">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/favicon.ico">
   <link rel="stylesheet" href="css/estilo.css">
   <!-- Contador de visitas: a definir (sem cookies). -->
@@ -13,7 +22,7 @@
 
 <header class="topo">
   <div class="envolve">
-    <a class="marca" href="index.html"><img src="img/logo.png" alt="">Bem-te-vi</a>
+    <a class="marca" href="index.html"><img src="img/logo.png" alt=""><span class="marca-nome">Bem-te-vi</span></a>
     <nav class="menu" aria-label="Seções">
       <a href="index.html#o-que-faz" class="opcional">O que faz</a>
       <a href="index.html#baixar">Baixar</a>
@@ -21,6 +30,16 @@
       <a href="index.html#planos">Em breve</a>
       <a href="index.html#contato">Contato</a>
     </nav>
+    <details class="menu-celular">
+      <summary aria-label="Abrir o menu">☰ Menu</summary>
+      <nav aria-label="Seções">
+        <a href="index.html#o-que-faz">O que faz</a>
+        <a href="index.html#baixar">Baixar</a>
+        <a href="tutorial.html">Como usar</a>
+        <a href="index.html#planos">Em breve</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -39,7 +58,7 @@
       <li><strong>BioCLIP 2</strong> (Imageomics): sugere a espécie. Licença MIT. <a href="https://imageomics.github.io/bioclip-2/">imageomics.github.io/bioclip-2</a></li>
       <li><strong>YOLO11</strong> (Ultralytics): encontra as aves na foto. Licença AGPL-3.0. <a href="https://github.com/ultralytics/ultralytics">github.com/ultralytics</a></li>
       <li><strong>GBIF</strong> (Global Biodiversity Information Facility): registros de ocorrência usados para montar a lista de espécies de cada estado. Fonte: <a href="https://www.gbif.org">GBIF.org</a></li>
-      <li><strong>eBird / Clements</strong> (Cornell Lab of Ornithology): nomes em português e classificação das aves. Fonte: <a href="https://ebird.org">eBird.org</a></li>
+      <li><strong>eBird / Clements</strong> (Cornell Lab of Ornithology): nomes em português e classificação das aves, pela lista mais recente na hora da instalação (hoje, a versão 2026). Fonte: <a href="https://ebird.org">eBird.org</a></li>
       <li><strong>IBGE</strong>: municípios e mapa, para transformar a localização da foto em cidade. Fonte: <a href="https://www.ibge.gov.br">ibge.gov.br</a></li>
       <li><strong>ExifTool</strong> (Phil Harvey): lê e grava as anotações das fotos. <a href="https://exiftool.org">exiftool.org</a></li>
     </ul>

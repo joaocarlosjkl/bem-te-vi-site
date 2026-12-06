@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bem-te-vi: catálogo de fotos</title>
   <meta name="description" content="Programa gratuito para Windows que descobre qual ave está na sua foto e organiza o seu catálogo. Funciona no seu computador, sem enviar as fotos para lugar nenhum.">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="Bem-te-vi: catálogo de fotos">
   <meta property="og:description" content="Descubra qual ave está na sua foto e organize o seu catálogo. Grátis, para Windows.">
-  <meta property="og:image" content="https://bemtevi.fot.br/img/logo.png">
+  <meta property="og:image" content="https://bemtevi.fot.br/img/og-imagem.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://bemtevi.fot.br/">
   <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/favicon.ico">
   <link rel="stylesheet" href="css/estilo.css">
   <!-- Contador de visitas: a definir (sem cookies). -->
@@ -18,7 +22,7 @@
 
 <header class="topo">
   <div class="envolve">
-    <a class="marca" href="#inicio"><img src="img/logo.png" alt="">Bem-te-vi</a>
+    <a class="marca" href="#inicio"><img src="img/logo.png" alt=""><span class="marca-nome">Bem-te-vi</span></a>
     <nav class="menu" aria-label="Seções">
       <a class="opcional" href="#o-que-faz">O que faz</a>
       <a href="#baixar">Baixar</a>
@@ -27,6 +31,17 @@
       <a href="#planos">Em breve</a>
       <a href="#contato">Contato</a>
     </nav>
+    <details class="menu-celular">
+      <summary aria-label="Abrir o menu">☰ Menu</summary>
+      <nav aria-label="Seções">
+        <a href="#o-que-faz">O que faz</a>
+        <a href="#baixar">Baixar</a>
+        <a href="tutorial.html">Como usar</a>
+        <a href="#perguntas">Perguntas</a>
+        <a href="#planos">Em breve</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -43,6 +58,7 @@
         <a class="botao botao-principal" href="#baixar">Baixar grátis</a>
         <a class="botao botao-secundario" href="tutorial.html">Ver como funciona</a>
       </div>
+      <p class="nota">Para Windows. Instalador de 36 MB; na instalação, baixa mais uns 2,5 GB, uma vez só.</p>
       <p class="nota">Open source, feito para a comunidade.</p>
     </div>
     <img class="logo-grande" src="img/logo.png" alt="Desenho de um bem-te-vi">
@@ -96,18 +112,18 @@
     <h2>Baixar</h2>
     <div class="baixar">
       <div>
-        <p class="introducao">O Bem-te-vi é gratuito e de código aberto. Esta é uma <strong>versão de teste</strong>: já funciona e foi usada num acervo real, mas ainda está sendo melhorada. Na primeira vez, experimente numa cópia de uma pasta de fotos.</p>
+        <p class="introducao">O Bem-te-vi é gratuito e de código aberto. Esta é uma <strong>versão Beta</strong>: já funciona e foi usada num acervo real, mas ainda está sendo melhorada. Na primeira vez, experimente numa cópia de uma pasta de fotos.</p>
         <div class="botoes">
           <a class="botao botao-principal" href="https://github.com/joaocarlosjkl/bem-te-vi/releases/download/v0.9-beta/Bem-te-vi-0.9-beta-instalador.exe">Baixar o instalador (36 MB)</a>
         </div>
         <p class="nota">Sempre a versão mais nova. <a href="https://github.com/joaocarlosjkl/bem-te-vi/releases/tag/v0.9-beta">Ver as novidades da versão</a></p>
       </div>
       <ul class="ficha">
-        <li><strong>Versão</strong> 0.9.3 (teste)</li>
+        <li><strong>Versão</strong> 0.9.3 Beta</li>
         <li><strong>Sistema</strong> Windows</li>
         <li><strong>Espaço livre</strong> no mínimo 5 GB</li>
         <li><strong>Placa de vídeo</strong> não precisa</li>
-        <li><strong>Internet</strong> só na instalação (baixa uns 2,5 GB, uma vez)</li>
+        <li><strong>Internet</strong> na instalação (baixa uns 2,5 GB, uma vez) e para atualizar</li>
         <li><strong>Idioma</strong> português</li>
         <li><strong>Espécies</strong> aves do Brasil</li>
       </ul>
@@ -126,6 +142,7 @@
       <li><h3>Espere o download terminar (pode demorar)</h3><p>Uma segunda janela baixa o restante, uns 2,5 GB, só desta vez. <strong>Esta é a parte demorada:</strong> pode levar de 15 minutos a mais de uma hora, conforme a velocidade da sua internet. Deixe a janela aberta até ela avisar que terminou. Depois disso o programa funciona sem internet. Se a internet cair no meio, abra o menu Iniciar, procure <span class="tela">Bem-te-vi</span> e use <span class="tela">Reparar instalação</span>.</p></li>
       <li><h3>Pronto</h3><p>Abra o <span class="tela">Bem-te-vi</span> pelo menu Iniciar. O <a href="tutorial.html">passo a passo de uso</a> mostra o resto.</p></li>
     </ol>
+    <div class="aviso"><p><strong>Enquanto usa o Bem-te-vi:</strong> deixe fechados os outros programas de fotos e pausada a sincronização com a nuvem. Assim ele consegue gravar as anotações sem conflito.</p></div>
   </div>
 </section>
 
