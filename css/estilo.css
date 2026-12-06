@@ -230,3 +230,6 @@ body > main { flex: 1; }
 }
 .sem-quebra { white-space: nowrap; }
 h1, h2, h3, .marca { -webkit-hyphens: manual; hyphens: manual; }
+.abertura .marca-linha { color: var(--texto-suave); margin: .9rem 0 .4rem; font-size: 1.05rem; }
+.abertura .marca-linha strong { color: var(--titulo); }
+.abertura h1 { font-size: clamp(1.9rem, 4.2vw, 2.9rem); max-width: 40rem; margin-bottom: .9rem; }
