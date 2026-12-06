@@ -164,3 +164,12 @@ details p { margin: .6rem 0 0; color: var(--texto-suave); }
 }
 .foto-falta code { font-size: .85rem; color: var(--marrom); }
 .voltar-topo { display: inline-block; margin-top: 1rem; font-size: .9rem; }
+
+/* Telas do programa na página principal */
+.tela-destaque { margin: 2.75rem 0 0; }
+.tela-destaque img, .galeria img { display: block; border: 1px solid var(--borda); border-radius: .7rem; box-shadow: 0 10px 30px rgba(0,0,0,.12); }
+.tela-destaque figcaption { text-align: center; color: var(--texto-suave); margin-top: .75rem; }
+.galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; margin-top: 2.25rem; }
+.galeria figure { margin: 0; }
+.galeria figcaption { font-size: .95rem; color: var(--texto-suave); margin-top: .5rem; }
+.mais-telas { margin: 1.25rem 0 0; }
