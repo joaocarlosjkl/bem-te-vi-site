@@ -191,3 +191,4 @@ details p { margin: .6rem 0 0; color: var(--texto-suave); }
   .mosaico { grid-template-columns: repeat(2, 1fr); }
   .mosaico .principal { grid-row: auto; }
 }
+.faixa-aves a { color: #f2c94c; }
