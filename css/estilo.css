@@ -240,3 +240,12 @@ h1, h2, h3, .marca { -webkit-hyphens: manual; hyphens: manual; }
   .aviso-celular { display: block; }
   .so-computador { display: none; }
 }
+
+/* Página de novidades */
+.versao { padding: 1.25rem 0 1.5rem; border-bottom: 1px solid var(--borda); }
+.versao:first-child { padding-top: 0; }
+.versao h2 { margin: 0 0 .4rem; font-size: 1.4rem; }
+.versao .data { display: block; font-size: .9rem; font-weight: normal; color: var(--texto-suave); margin-top: .2rem; }
+.versao ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+.versao li { margin: .35rem 0; }
+.versao + .nota { margin-top: 1.5rem; }

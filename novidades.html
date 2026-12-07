@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novidades do Bem-te-vi</title>
+  <meta name="description" content="O que mudou em cada versão do Bem-te-vi.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Novidades do Bem-te-vi">
+  <meta property="og:description" content="O que mudou em cada versão do Bem-te-vi.">
+  <meta property="og:image" content="https://bemtevi.fot.br/img/og-imagem.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://bemtevi.fot.br/novidades.html">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="css/estilo.css">
+  <!-- Contador de visitas: a definir (sem cookies). -->
+</head>
+<body>
+
+<header class="topo">
+  <div class="envolve">
+    <a class="marca" href="index.html"><img src="img/logo.png" alt=""><span class="marca-nome">Bem-te-vi</span></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="index.html#o-que-faz" class="opcional">O que faz</a>
+      <a href="index.html#baixar">Baixar</a>
+      <a href="tutorial.html">Como usar</a>
+      <a href="index.html#planos">Em breve</a>
+      <a href="index.html#contato">Contato</a>
+    </nav>
+    <details class="menu-celular">
+      <summary aria-label="Abrir o menu">☰ Menu</summary>
+      <nav aria-label="Seções">
+        <a href="index.html#o-que-faz">O que faz</a>
+        <a href="index.html#baixar">Baixar</a>
+        <a href="tutorial.html">Como usar</a>
+        <a href="index.html#planos">Em breve</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main>
+
+<div class="tutorial-cabeca">
+  <div class="envolve">
+    <h1>Novidades</h1>
+    <p>O que mudou em cada versão. Para atualizar o programa: <span class="tela">?</span> (Ajuda) → <span class="tela">Verificar atualização</span>.</p>
+  </div>
+</div>
+
+<section class="pagina-simples">
+  <div class="envolve">
+
+    <article class="versao" id="v1.0.1">
+      <h2>Versão 1.0.1 <span class="data">7 de dezembro de 2026</span></h2>
+      <p>Ajustes nos botões de confirmar, rejeitar e ignorar, para ficarem mais simples.</p>
+      <ul>
+        <li><strong>Ignorar (⊘) agora tira a marcação</strong>: útil quando o programa marcou algo que não é ave. Para trazer de volta: botão direito na foto.</li>
+        <li><strong>Rejeitar (✗)</strong> manda a ave para <strong>Incertas</strong>, na aba Aves, para você escolher a espécie certa depois.</li>
+        <li>A aba Aves ficou só com <strong>Sem confirmação</strong> e <strong>Incertas</strong> (e as confirmadas, por espécie). As aves ignoradas antes perdem a marcação, como no Ignorar novo.</li>
+        <li><strong>Botões na etiqueta da ave, na foto</strong>: ✓ sempre visível; ✗ e ⊘ aparecem ao passar o mouse. Ave já decidida mostra só o nome.</li>
+        <li><strong>Desfazer a decisão</strong>: botão direito sobre o quadrado da ave.</li>
+        <li>Painel da foto mais limpo: saíram os quadros da sequência e o “Confirmada”.</li>
+        <li>Correção: na aba Aves, a tela piscava ao ignorar uma ave.</li>
+      </ul>
+    </article>
+
+    <article class="versao" id="v1.0">
+      <h2>Versão 1.0 <span class="data">7 de dezembro de 2026</span></h2>
+      <p>A primeira versão depois da fase de testes (Beta).</p>
+      <ul>
+        <li><strong>Nova organização das tags</strong>: <span class="tela">Biota|Animalia|Aves|Ordem|Família|Gênero|Espécie</span>, com o nome científico em cada nível e o nome popular só na espécie. Nas fotos já confirmadas com a organização anterior (<span class="tela">Aves|…</span>), o programa troca sozinho ao abrir a pasta.</li>
+        <li><strong>Classificação no alto da tela</strong>: a ave da foto aparece como Aves › Ordem › Família › Gênero › Espécie. Clique num nível para ver só as fotos dele (vale também na aba Aves); clique de novo para tirar o filtro.</li>
+        <li><strong>Mais rápido em pastas grandes</strong>: grade, miniaturas, busca no catálogo todo e aba Aves.</li>
+        <li>O que você confirma é gravado primeiro, mesmo com muitas fotos esperando na fila de gravação.</li>
+        <li>Correção: se outro programa estivesse lendo um arquivo do catálogo naquele instante, uma decisão podia não ser salva.</li>
+        <li>Correção: numa pasta só com subpastas (com “Incluir subpastas” ligado), “Refazer a identificação” dava erro; agora ele pede para abrir a subpasta.</li>
+      </ul>
+    </article>
+
+    <p class="nota">Antes da 1.0 houve as versões de teste (Beta), que não estão mais disponíveis. Os instaladores de cada versão desde a 1.0 ficam na <a href="https://github.com/joaocarlosjkl/bem-te-vi/releases">página de versões do programa</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="envolve">
+    <p>© 2026 <a href="https://www.instagram.com/joaocarloslf/">joaocarloslf</a></p>
+    <p>Programa livre, licença <a href="https://github.com/joaocarlosjkl/bem-te-vi/blob/main/LICENSE">GNU AGPL-3.0</a> · <a href="https://github.com/joaocarlosjkl/bem-te-vi">código aberto</a> · <a href="novidades.html">Novidades</a> · <a href="creditos.html">Créditos</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
