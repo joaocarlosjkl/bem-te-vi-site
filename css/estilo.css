@@ -249,3 +249,5 @@ h1, h2, h3, .marca { -webkit-hyphens: manual; hyphens: manual; }
 .versao ul { margin: .5rem 0 0; padding-left: 1.2rem; }
 .versao li { margin: .35rem 0; }
 .versao + .nota { margin-top: 1.5rem; }
+.baixar-versao { margin: .6rem 0 .8rem; }
+.baixar-versao .botao { font-size: .95rem; padding: .5rem 1rem; }
